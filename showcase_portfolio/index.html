@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Personal Website</title>
+    <link href="style.css" type="text/css" rel="stylesheet" />
+    <script defer src="script.js"></script>
+  </head>
+  <body>
+<!-- Home section -->
+<section id="home" class="home">
+  <h1>MELANY</h1>
+  <div class="tagline">
+    <span id="typed-text"></span>
+  </div>
+
+  <!-- Tape -->
+  <div class="tape tape1">
+      <span class="tape-text">
+    *UX/UI DESIGNER *UX/UI DESIGNER *UX/UI DESIGNER **UX/UI DESIGNER *UX/UI DESIGNER *UX/UI DESIGNER *UX/UI DESIGNER *UX/UI DESIGNER *UX/UI DESIGNER *UX/UI DESIGN
+    *UX/UI DESIGNER **UX/UI DESIGNER *UX/UI DESIGNER *UX/UI DESIGNER"*UX/UI DESIGNER **UX/UI DESIGNER *UX/UI DESIGNER *UX/UI DESIGNER"*UX/UI DESIGNER **UX/UI DESIGNER *UX/UI DESIGNER *UX/UI DESIGNER"</span>
+  </div>
+
+  <div class="tape tape2">
+    <span class="tape-text">
+    *UX/UI DESIGNER *UX/UI DESIGNER *UX/UI DESIGNER **UX/UI DESIGNER *UX/UI DESIGNER *UX/UI DESIGNER *UX/UI DESIGNER *UX/UI DESIGNER *UX/UI DESIGNER *UX/UI DESIGN
+   *UX/UI DESIGNER *UX/UI DESIGNER *UX/UI DESIGNER *UX/UI DESIGNER*UX/UI DESIGNER **UX/UI DESIGNER *UX/UI DESIGNER *UX/UI DESIGNER"*UX/UI DESIGNER **UX/UI DESIGNER *UX/UI DESIGNER *UX/UI DESIGNER"</span>
+  </div>
+
+  <!-- Main Image -->
+  <div class="main-image">
+    <img src="picture/myself1.png" alt="Melany" />
+  </div>
+
+  <!-- Navigation -->
+  <nav class="nav-bar">
+    <ul>
+      <li><a href="#home" >Home</a></li>
+      <li><a href="#about">About me</a></li>
+      <li><a href="#projects">Projects</a></li>
+     
+    </ul>
+  </nav>
+</section>
+
+
+    <!-- About section -->
+    <section id="about" class="about">
+  <h2>About Me</h2>
+
+  <div class="about-content">
+    <!-- Left side -->
+    <div class="about-left">
+      <div class="about-image-container">
+        <img src=
+        "/picture/myself.png" alt="My Photo" class="about-image" />
+      </div>
+
+      <div class="phrase">
+        <p>"Design is about empathy as much as aesthetics"</p>
+      </div>
+    </div>
+
+    <!-- Right side -->
+    <div class="about-right">
+      <div class="about-text">
+        <p>
+          I am a passionate UX/UI designer with a strong foundation in
+          wireframing, prototyping, user research, visual design, and
+          front-end development. Through my academic journey, I have honed my
+          ability to create user-centered designs, from initial research and
+          low-fidelity wireframes to interactive prototypes and visually
+          engaging interfaces.
+        </p>
+        <p>
+          I am dedicated to bridging the gap between design and development,
+          using front-end coding skills to turn designs into functional web
+          experiences. Eager to learn and collaborate, I aim to contribute to
+          seamless, user-friendly digital solutions.
+        </p>
+      </div>
+
+      <div class="skills">
+        <ul>
+          <li><img src="picture/wireframe.png" alt="Wireframing Icon" />Wireframing</li>
+          <li><img src="picture/prototype.png" alt="Prototyping Icon" />Prototyping</li>
+          <li><img src="picture/research.png" alt="Research Icon" />Research</li>
+          <li><img src="visual-design.png" alt="Visual Design Icon" />Visual Design</li>
+          <li><img src="picture/coding.png" alt="Front-end Development Icon" />Front-end Development</li>
+        </ul>
+
+        <button id="resume-btn" onclick="window.open('cv-melany.pdf', '_blank')">
+          Resume
+        </button>
+      </div>
+    </div>
+  </div>
+</section>
+
+    <!-- Projects -->
+    <section id="projects" class="projects">
+      <h2>Featured Projects</h2>
+      <div class="project-grid"> 
+        <div class="project-item" data-link="html/project1.html">
+          <img src="picture/idea.jpg" alt="Project 1" />
+          <div class="project-info">
+            <h3>Logo's</h3>
+            <p>Logo's I've created to represent my portfolio or an app.</p>
+            <a href="html/project1.html">Take a look</a>
+          </div>
+        </div>
+
+        <div class="project-item" data-link="html/project2.html">
+          <img src="picture/internship.png" alt="Project 2" />
+          <div class="project-info">
+            <h3>First internship</h3>
+            <p>User research & mobile prototypes @Equine integration</p>
+            <a href="html/project2.html">Take a look</a>
+          </div>
+        </div>
+         <div class="project-item" data-link="html/project3.html">
+          <img src="picture/erion.png" alt="Project 3" />
+          <div class="project-info">
+            <h3>Erion Website</h3>
+            <p>A website for a client which is a artist.</p>
+            <a href="html/project3.html">Take a look</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Social media -->
+    <div class="social">
+      <a
+        href="https://www.linkedin.com/public-profile/settings?trk=d_flagship3_profile_self_view_public_profile"
+        target="_blank"
+      >
+        <img src="picture/linkedin.png" alt="LinkedIn" class="social-icon" />
+      </a>
+      <a href="https://www.instagram.com/sweet_reyes/?next=%2F" target="_blank">
+        <img src="picture/insta.webp" alt="Instagram" class="social-icon" />
+      </a>
+      <a
+        href="https://www.facebook.com/profile.php?id=100078869832421"
+        target="_blank"
+      >
+        <img src="picture/facebook.webp" alt="Facebook" class="social-icon" />
+      </a>
+    </div>
+  </body>
+</html>
